@@ -315,3 +315,7 @@ img.missing { visibility: hidden; }
   background: rgba(41, 88, 129, .92); color: #fff; text-shadow: none;
 }
 .banner p a { color: #fff; }
+
+/* "Join the Lab" button on the Team banner: same steel blue as the banner subtitle boxes */
+.banner .btn { background: rgba(41, 88, 129, .92); color: #fff; }
+.banner .btn:hover { background: #1f4766; }
