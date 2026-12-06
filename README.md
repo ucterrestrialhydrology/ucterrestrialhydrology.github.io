@@ -5,11 +5,11 @@ Static copy of https://www.httpswwwucterrestrialhydrology.org/ (Wix), rebuilt as
 | Page | File | Old Wix URL |
 |---|---|---|
 | Home | `index.html` | `/` |
-| Projects | `projects.html` | `/copy-of-projects1` |
-| Data | `data.html` | `/copy-of-projects` |
-| News | `news.html` | `/news` |
 | Team | `team.html` | `/copy-of-team` |
+| News | `news.html` | `/news` |
+| Projects | `projects.html` | `/copy-of-projects1` |
 | Publications | `publications.html` | `/publications` |
+| Data | `data.html` | `/copy-of-projects` |
 | Photos | `photos.html` | `/about-1` |
 | Join the Lab | `join.html` | `/copy-of-join-the-lab1` |
 

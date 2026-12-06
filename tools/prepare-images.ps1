@@ -29,6 +29,7 @@ $map = [ordered]@{
   "data-glow.png"                 = "cover image 1.png"
   "data-clear-tp.png"             = "ercae4f60f2_hr_2.png"
   # Page banners
+  "banner-data.jpg"               = "alaska-g1c969e739_1920.jpg"
   "banner-news.jpg"               = "zanskar-river-ge755a0661_1920.jpg"
   "banner-team.jpg"               = "yellow river.jpg"
   "banner-join.jpg"               = "IMG_0561.JPG"

@@ -308,3 +308,10 @@ img.missing { visibility: hidden; }
 .hero::before { background: rgba(0,0,0,.06); }
 .banner h1, .banner p { text-shadow: 0 1px 3px rgba(0,0,0,.55), 0 0 18px rgba(0,0,0,.35); }
 @media (max-width: 560px) { .banner { min-height: 280px; } }
+
+/* Line under each banner title: white text on a steel-blue box, as on the original site */
+.banner p {
+  display: table; margin: 6px auto 0; padding: 5px 14px;
+  background: rgba(41, 88, 129, .92); color: #fff; text-shadow: none;
+}
+.banner p a { color: #fff; }
