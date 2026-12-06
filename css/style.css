@@ -319,3 +319,10 @@ img.missing { visibility: hidden; }
 /* "Join the Lab" button on the Team banner: same steel blue as the banner subtitle boxes */
 .banner .btn { background: rgba(41, 88, 129, .92); color: #fff; }
 .banner .btn:hover { background: #1f4766; }
+
+/* Tighter blue boxes: just a little larger than the text, so they cover less of the photo */
+.banner p { padding: 1px 6px; line-height: 1.4; }
+.banner .btn { padding: 2px 8px; line-height: 1.4; margin-top: 12px; }
+
+/* Join button: normal case instead of all caps */
+.banner .btn { text-transform: none; letter-spacing: .3px; }
