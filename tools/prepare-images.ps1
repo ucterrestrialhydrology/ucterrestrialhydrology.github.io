@@ -76,7 +76,10 @@ foreach ($target in $map.Keys) {
       8 { $img.RotateFlip("Rotate270FlipNone") }
     }
   }
-  $scale = [math]::Min(1.0, $maxSize / [math]::Max($img.Width, $img.Height))
+  # Full-width banners get more pixels so they stay sharp on large/high-resolution screens.
+  $limit = $maxSize
+  if ($target -match '^(hero-|banner-|area-rivers|area-arctic)') { $limit = 2560 }
+  $scale = [math]::Min(1.0, $limit / [math]::Max($img.Width, $img.Height))
   $w = [int]($img.Width * $scale); $h = [int]($img.Height * $scale)
   $bmp = New-Object System.Drawing.Bitmap $w, $h
   $g = [System.Drawing.Graphics]::FromImage($bmp)

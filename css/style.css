@@ -300,3 +300,11 @@ img.missing { visibility: hidden; }
   /* Phones/tablets don't support fixed backgrounds well: show the top part instead. */
   .hero { background-attachment: scroll; background-position: center 30%; min-height: 420px; }
 }
+
+/* Page banners: same height as the original site (~400px) and no heavy tint,
+   so the photo shows clearly; a soft text shadow keeps the white text readable. */
+.banner { min-height: 400px; }
+.banner::before { background: rgba(0,0,0,.10); }
+.hero::before { background: rgba(0,0,0,.06); }
+.banner h1, .banner p { text-shadow: 0 1px 3px rgba(0,0,0,.55), 0 0 18px rgba(0,0,0,.35); }
+@media (max-width: 560px) { .banner { min-height: 280px; } }
