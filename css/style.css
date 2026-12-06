@@ -253,7 +253,7 @@ img.missing { visibility: hidden; }
 .tag-event  { --c: #182153; }
 .news .tag {
   display: inline-block; min-width: 118px; margin-right: 8px; padding: 1px 10px;
-  border-radius: 12px; text-align: center; vertical-align: 1px;
+  border-radius: 4px; text-align: center; vertical-align: 1px;
   font-size: 12px; font-weight: 800; letter-spacing: .3px; text-transform: uppercase;
   color: var(--c); background: color-mix(in srgb, var(--c) 11%, #fff);
   border: 1px solid color-mix(in srgb, var(--c) 35%, #fff);
@@ -267,7 +267,7 @@ img.missing { visibility: hidden; }
 .news-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 34px; }
 .news-filter button {
   font: inherit; font-size: 14px; cursor: pointer; padding: 5px 14px;
-  border: 1px solid var(--line); border-radius: 18px; background: #fff; color: #333;
+  border: 1px solid var(--line); border-radius: 5px; background: #fff; color: #333;
 }
 .news-filter button:hover { border-color: var(--navy); }
 .news-filter button.active { background: var(--navy); border-color: var(--navy); color: #fff; }
