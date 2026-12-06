@@ -34,7 +34,7 @@ $map = [ordered]@{
   "banner-team.jpg"               = "yellow river.jpg"
   "banner-join.jpg"               = "IMG_0561.JPG"
   # Team
-  "icon-google-scholar.png"       = "google scholar.png"
+  "icon-google-scholar.png" = "gscholar.png"
   "team-dongmei-feng.jpg"         = "0304_crop1.jpg"
   "team-jonathan-flores.jpg"      = "lab_photo.jpg"
   "team-haiping-ai.jpg"           = "IMG_7427.jpeg"
