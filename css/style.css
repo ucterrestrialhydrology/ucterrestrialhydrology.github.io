@@ -326,3 +326,8 @@ img.missing { visibility: hidden; }
 
 /* Join button: normal case instead of all caps */
 .banner .btn { text-transform: none; letter-spacing: .3px; }
+
+/* Image credits */
+.img-credit { margin: 6px 0 0; font-size: 12px; line-height: 1.4; color: #777; text-align: right; }
+.dataset-media { margin: 0; }
+.credits h3 { margin: 32px 0 8px; font-size: 20px; }
