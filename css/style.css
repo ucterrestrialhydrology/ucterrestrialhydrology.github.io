@@ -279,12 +279,13 @@ img.missing { visibility: hidden; }
   .news .tag { min-width: 0; }
 }
 
-/* Team: Google Scholar link under the PI photo */
+/* Team: Google Scholar and UC profile links under the PI photo */
 .pi-photo img:first-child { width: 100%; aspect-ratio: 451 / 430; object-fit: cover; }
 .scholar-link {
-  display: inline-flex; align-items: center; gap: 10px; margin-top: 14px;
+  display: flex; width: fit-content; align-items: center; gap: 10px; margin-top: 14px;
   text-decoration: none; font-weight: 700; color: var(--navy);
 }
+.scholar-link + .scholar-link { margin-top: 10px; }
 .pi .scholar-link img { width: 28px; height: 28px; max-width: none; aspect-ratio: auto; flex: none; border-radius: 6px; }
 
 /* Publications: highlight badges, colour by kind */
