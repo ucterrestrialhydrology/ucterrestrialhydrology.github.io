@@ -27,7 +27,7 @@ $map = [ordered]@{
   # Data
   "data-radr.jpg"                 = "Figure3_main_tif_edited.jpg"
   "data-glow.png"                 = "cover image 1.png"
-  "data-clear-tp.png"             = "ercae4f60f2_hr_2.png"
+  "data-clear-tp.png"             = "ercae4f60f2_hr_2_cropped.png"
   # Page banners
   "banner-data.jpg"               = "alaska-g1c969e739_1920.jpg"
   "banner-news.jpg"               = "zanskar-river-ge755a0661_1920.jpg"

@@ -21,7 +21,6 @@ images/*
 !images/banner-team.jpg
 !images/banner-join.jpg
 !images/icon-google-scholar.png
-!images/icon-uc.svg
 !images/team-dongmei-feng.jpg
 !images/team-jonathan-flores.jpg
 !images/team-haiping-ai.jpg
@@ -44,6 +43,7 @@ images/*
 !images/photo-09.jpg
 !images/photo-10.jpg
 !images/photo-11.jpg
+!images/icon-uc.svg
 
 CLAUDE.md
 .claude/

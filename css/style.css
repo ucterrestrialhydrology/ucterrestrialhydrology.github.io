@@ -133,6 +133,7 @@ b, strong { font-weight: 700; }
 .dataset:last-child { border-bottom: 0; }
 .dataset h2 { font-size: 30px; margin: 0 0 12px; }
 .dataset img { width: 100%; aspect-ratio: 345 / 247; object-fit: cover; }
+.dataset img.fit-whole { aspect-ratio: auto; object-fit: contain; }  /* wide figures: show the whole image */
 
 /* ---------- News ---------- */
 .news-month { margin: 30px 0 6px; font-size: 20px; font-weight: 700; color: var(--navy); }
