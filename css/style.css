@@ -291,6 +291,7 @@ img.missing { visibility: hidden; }
 
 /* Publications: highlight badges, colour by kind */
 .badge { --c: var(--navy); color: var(--c); background: color-mix(in srgb, var(--c) 11%, #fff); border: 1px solid color-mix(in srgb, var(--c) 35%, #fff); }
+a.badge { text-decoration: none; }
 .badge-media     { --c: #c0392b; }  /* media coverage, e.g. CNN */
 .badge-top       { --c: #b7791f; }  /* top viewed / downloaded / cited */
 .badge-highlight { --c: #1d8f50; }  /* editor's highlight */
