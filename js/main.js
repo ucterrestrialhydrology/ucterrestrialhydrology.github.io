@@ -92,8 +92,8 @@ document.addEventListener("DOMContentLoaded", function () {
     el.textContent = new Date().getFullYear();
   });
 
-  // Lightbox for the photo gallery
-  var links = Array.prototype.slice.call(document.querySelectorAll(".gallery a"));
+  // Lightbox for the photo gallery and the Projects/Data figures
+  var links = Array.prototype.slice.call(document.querySelectorAll(".gallery a, a.zoom"));
   if (!links.length) return;
   var box = document.createElement("div");
   box.className = "lightbox";

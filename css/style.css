@@ -304,11 +304,11 @@ a.badge { text-decoration: none; }
   .hero { background-attachment: scroll; background-position: center 30%; min-height: 420px; }
 }
 
-/* Page banners: same height as the original site (~400px) and no heavy tint,
+/* Page banners: no heavy tint,
    so the photo shows clearly; a soft text shadow keeps the white text readable. */
-/* On wide windows the banner grows with the width (up to 70% of the window height),
-   so about half of the photo stays visible instead of a thin strip. */
-.banner { min-height: max(400px, min(36vw, 70vh)); }
+/* On wide windows the banner grows with the width (up to about half the window height),
+   so about 40% of the photo stays visible instead of a thin strip. */
+.banner { min-height: max(300px, min(27vw, 52.5vh)); }
 .banner::before { background: rgba(0,0,0,.10); }
 .hero::before { background: rgba(0,0,0,.06); }
 .banner h1, .banner p { text-shadow: 0 1px 3px rgba(0,0,0,.55), 0 0 18px rgba(0,0,0,.35); }
@@ -336,3 +336,11 @@ a.badge { text-decoration: none; }
 .img-credit { margin: 6px 0 0; font-size: 12px; line-height: 1.4; color: #777; text-align: right; }
 .dataset-media { margin: 0; }
 .credits h3 { margin: 32px 0 8px; font-size: 20px; }
+
+/* Projects and Data: wider page and larger figures; click a figure to enlarge it */
+.container.wide { max-width: 1200px; }
+.wide .row, .wide .dataset { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: 44px; }
+.zoom { display: block; cursor: zoom-in; }
+.zoom:hover { opacity: 1; }
+.lightbox img { background: #fff; }
+@media (max-width: 820px) { .wide .row, .wide .dataset { grid-template-columns: minmax(0, 1fr); } }

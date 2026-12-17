@@ -28,6 +28,15 @@ $map = [ordered]@{
   "data-radr.jpg"                 = "Figure3_main_tif_edited.jpg"
   "data-glow.png"                 = "cover image 1.png"
   "data-clear-tp.png"             = "ercae4f60f2_hr_2_cropped.png"
+  # Large versions of the Projects/Data figures: loaded only when a figure is clicked
+  "large-ohio-hab.png"            = "figure1_v3.tiff"
+  "large-global-discharge.png"    = "map32.tiff"
+  "large-water-quality.png"       = "Picture3.png"
+  "large-river-width.jpg"         = "wrcr26167-fig-0003-m_edited.jpg"
+  "large-rs-discharge.jpg"        = "wrcr24163-fig-0002-m.jpg"
+  "large-radr.jpg"                = "Figure3_main_tif_edited.jpg"
+  "large-glow.png"                = "cover image 1.png"
+  "large-clear-tp.png"            = "ercae4f60f2_hr_2_cropped.png"
   # Page banners
   "banner-data.jpg"               = "alaska-g1c969e739_1920.jpg"
   "banner-news.jpg"               = "zanskar-river-ge755a0661_1920.jpg"
@@ -80,6 +89,7 @@ foreach ($target in $map.Keys) {
   # Full-width banners get more pixels so they stay sharp on large/high-resolution screens.
   $limit = $maxSize
   if ($target -match '^(hero-|banner-|area-rivers|area-arctic)') { $limit = 2560 }
+  if ($target -match '^large-') { $limit = 2800 }
   $scale = [math]::Min(1.0, $limit / [math]::Max($img.Width, $img.Height))
   $w = [int]($img.Width * $scale); $h = [int]($img.Height * $scale)
   $bmp = New-Object System.Drawing.Bitmap $w, $h
